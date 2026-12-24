@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prachalit Parate · Backend &amp; AI Engineer</title>
+<meta name="description" content="Backend engineer in Pune building Java and Spring Boot services and production LLM agents.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5cff'/><text x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'>PP</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top">prachalit<b>.</b></a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <p class="eyebrow">Pune, India · SDE II at Cohesity</p>
+      <h1>Hi, I'm <span class="grad">Prachalit Parate</span></h1>
+      <p class="role">I build <span id="typed">production AI agents</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">Backend engineer with 3+ years in Java and Spring Boot, now taking LLM systems to production on real, high-volume data.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="mailto:prachalitparate13@gmail.com">Get in touch</a>
+      </div>
+    </div>
+    <div class="avatar"><img src="photo.jpg" alt="Prachalit Parate" width="424" height="588"></div>
+  </section>
+
+  <section class="stats" aria-label="Highlights">
+    <div class="stat reveal"><strong data-to="98" data-suffix="%">98%</strong><span>data accuracy, up from about 77%</span></div>
+    <div class="stat reveal"><strong data-to="1.9" data-suffix="s">1.9s</strong><span>query time, down from 25s</span></div>
+    <div class="stat reveal"><strong data-to="40" data-suffix="%">40%</strong><span>faster support resolution</span></div>
+    <div class="stat reveal"><strong data-to="85" data-suffix="%+">85%+</strong><span>test coverage, up from near zero</span></div>
+  </section>
+
+  <section id="about" class="block">
+    <h2 class="reveal">About</h2>
+    <p class="big reveal">I like turning messy, data-heavy problems into automation that people rely on, like an agent that catches data problems across millions of records before the business sees them.</p>
+    <p class="muted reveal">M.Sc. Industrial Mathematics and Computer Application, Fergusson College, Pune (CGPA 9.97/10), 2020–2023.</p>
+  </section>
+
+  <section id="experience" class="block">
+    <h2 class="reveal">Experience</h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <p class="when">Dec 2024 – Present</p>
+        <h3>Software Development Engineer II, Backend &amp; AI · Cohesity</h3>
+        <ul>
+          <li>Built an AI agent that validates millions of records against business-configurable rules; accuracy rose from about 77% to 98%.</li>
+          <li>Built a multi-agent record-merge service that replaced a paid deduplication tool.</li>
+          <li>Built an AI-native support platform; LLM orchestration cut average resolution time by 40%.</li>
+          <li>Built a Claude API code validator that generates unit tests, taking coverage to 85%+ on a legacy codebase.</li>
+          <li>Migrated critical Oracle datasets to the cloud with zero downtime.</li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when">Jul 2023 – Dec 2024</p>
+        <h3>Associate IT Developer · Veritas Technologies</h3>
+        <ul>
+          <li>Led the backend rewrite of a monolith into Spring Boot microservices with role-based access control.</li>
+          <li>Cut a slow query path from 25–30s to 1.9s with server-side pagination and cursor streaming.</li>
+          <li>Deployed a shared API Gateway for three internal applications.</li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when">Jan 2023 – Jun 2023</p>
+        <h3>Software Engineering Intern · Veritas Technologies</h3>
+        <ul>
+          <li>Built an operations dashboard that saves the Order Management team 18+ hours a week.</li>
+          <li>Built a container registry REST API with scoped permissions and audit-compliant tracking.</li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when">2021 – 2022</p>
+        <h3>Research Intern, KernelPI · Analyst Intern, IE Capital</h3>
+      </li>
+    </ol>
+  </section>
+
+  <section id="projects" class="block">
+    <h2 class="reveal">Projects</h2>
+    <div class="cards">
+      <a class="card reveal" href="https://github.com/prachalitparate13/SC360" target="_blank" rel="noopener">
+        <h3>SPC360 ↗</h3>
+        <p>Supply chain monitoring for disaster scenarios, with a GraphQL backend and AI-based disruption predictions.</p>
+        <p class="tags"><span>GraphQL</span><span>MongoDB</span><span>React</span><span>AI</span></p>
+      </a>
+      <a class="card reveal" href="https://github.com/prachalitparate13/VerbaSync" target="_blank" rel="noopener">
+        <h3>VerbaSync ↗</h3>
+        <p>Speech transcription and translation that runs entirely in the browser.</p>
+        <p class="tags"><span>React</span><span>HuggingFace.js</span><span>Web Workers</span></p>
+      </a>
+      <a class="card reveal" href="https://github.com/prachalitparate13/N-Beats-Algorithm-Implementation" target="_blank" rel="noopener">
+        <h3>N-BEATS Forecasting ↗</h3>
+        <p>Implementation of the N-BEATS and RevIN algorithms for time series forecasting.</p>
+        <p class="tags"><span>Python</span><span>Deep Learning</span></p>
+      </a>
+    </div>
+  </section>
+
+  <section id="skills" class="block">
+    <h2 class="reveal">Skills</h2>
+    <dl class="skills">
+      <div class="reveal"><dt>AI / LLM</dt><dd><span>AI Agents</span><span>Multi-Agent Systems</span><span>LLM Orchestration</span><span>Claude API</span><span>Prompt Engineering</span><span>Structured Output</span></dd></div>
+      <div class="reveal"><dt>Backend</dt><dd><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Hibernate</span><span>REST</span><span>GraphQL</span><span>Microservices</span><span>Event-Driven</span><span>API Gateway</span></dd></div>
+      <div class="reveal"><dt>Data</dt><dd><span>Oracle</span><span>PostgreSQL</span><span>MongoDB</span><span>SQL</span><span>PL/SQL</span></dd></div>
+      <div class="reveal"><dt>Security &amp; Integration</dt><dd><span>OAuth 2.0</span><span>JWT</span><span>Auth0</span><span>RBAC</span><span>Workato</span><span>Salesforce APIs</span><span>Jira API</span></dd></div>
+      <div class="reveal"><dt>Also</dt><dd><span>Python</span><span>JavaScript</span><span>React</span><span>Redux</span><span>Tailwind</span><span>Docker</span><span>Git</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="block contact">
+    <h2 class="reveal">Let's build something</h2>
+    <p class="muted reveal">Open to product-focused roles where backend and AI work come together.</p>
+    <div class="actions reveal">
+      <a class="btn primary" href="mailto:prachalitparate13@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/prachalit-parate" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/prachalitparate13" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>© Prachalit Parate</footer>
+</body>
+</html>
